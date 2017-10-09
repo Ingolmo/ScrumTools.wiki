@@ -1,5 +1,8 @@
 In this region, there will be displayed some explanations about the Technical Methodology used when applying Scrum. The aim of this is NOT to form about how to apply Agile Methodologies to a development project, but help with some notes regarding the basic definition of the methodology.
 
+## Scrum
+Scrum (n): A framework within which people can address complex adaptive problems, while productively and creatively delivering products of the highest possible value.
+
 ## The 12 Agile Principles
 
 The Principles behind the Agile Manifesto, commonly referred to as the 12 Agile Principles, are a set of guiding concepts that support project teams in implementing agile projects. Use these principles as a litmus test to determine whether or not you’re being agile in your project work and thinking:
